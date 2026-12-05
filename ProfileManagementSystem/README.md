@@ -1,8 +1,8 @@
 # Profile Management System
 
-**Student Name: FATIMAH AZ ZAHRA BINTI ABD AZIZ
-**Student ID: 2026133533
-**Course: CS230 - Individual Assignment 2
+Student Name: FATIMAH AZ ZAHRA BINTI ABD AZIZ
+Student ID: 2026133533
+Course: CS230 - Individual Assignment 2
 
 ## Project Description
 
